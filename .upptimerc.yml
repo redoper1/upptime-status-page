@@ -64,4 +64,6 @@ workflowSchedule:
   updateTemplate: "0 0 * * *"
   updates: "0 3 * * *"
   #uptime: "*/5 * * * *"
-  uptime: "7,37 * * * *"
+  # n8n runs Uptime CI every 30 minutes. Keep a yearly GitHub fallback
+  # because Upptime regenerates a default schedule if this setting is omitted.
+  uptime: "11 3 1 1 *"
