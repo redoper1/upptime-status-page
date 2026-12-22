@@ -198,9 +198,9 @@
     "slug": "status",
     "status": "up",
     "uptime": "98.39%",
-    "uptimeDay": "94.73%",
+    "uptimeDay": "94.59%",
     "uptimeWeek": "79.02%",
-    "uptimeMonth": "93.60%",
+    "uptimeMonth": "93.59%",
     "uptimeYear": "92.88%",
     "time": 197,
     "timeDay": 147,
@@ -253,7 +253,7 @@
       "2026-12-15": 1440,
       "2026-12-14": 202,
       "2026-12-21": 75,
-      "2026-12-22": 1
+      "2026-12-22": 3
     }
   },
   {
@@ -261,16 +261,16 @@
     "url": "https://analytics.davidrychly.cz/",
     "icon": "https://icons.duckduckgo.com/ip3/analytics.davidrychly.cz.ico",
     "slug": "analytics",
-    "status": "down",
+    "status": "up",
     "uptime": "96.12%",
-    "uptimeDay": "94.73%",
+    "uptimeDay": "94.59%",
     "uptimeWeek": "79.02%",
-    "uptimeMonth": "93.60%",
+    "uptimeMonth": "93.59%",
     "uptimeYear": "94.69%",
-    "time": 1972,
-    "timeDay": 2184,
-    "timeWeek": 2189,
-    "timeMonth": 2201,
+    "time": 1973,
+    "timeDay": 2171,
+    "timeWeek": 2183,
+    "timeMonth": 2199,
     "timeYear": 2057,
     "dailyMinutesDown": {
       "2026-02-05": 504,
@@ -307,7 +307,7 @@
       "2026-12-15": 1440,
       "2026-12-14": 202,
       "2026-12-21": 75,
-      "2026-12-22": 1
+      "2026-12-22": 3
     }
   },
   {
