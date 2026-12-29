@@ -1,0 +1,19 @@
+# Dependabot update policy: group compatible updates; major updates remain separate.
+# Limit routine version PRs to reduce churn.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 2
+    rebase-strategy: "auto"
+    groups:
+      minor-patch:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
